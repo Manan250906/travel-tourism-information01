@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+  <defs>
+    <linearGradient id="iSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0b1d2e"/>
+      <stop offset="65%" stop-color="#153d56"/>
+      <stop offset="100%" stop-color="#22577a"/>
+    </linearGradient>
+    <linearGradient id="aurora" x1="0" y1="0" x2="1" y2="0.4">
+      <stop offset="0%" stop-color="#38ef7d" stop-opacity="0.1"/>
+      <stop offset="50%" stop-color="#38ef7d" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#56ccf2" stop-opacity="0.15"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#iSky)"/>
+  <path d="M0 150 Q200 60 400 130 T800 90 L800 220 Q580 170 390 210 T0 230 Z" fill="url(#aurora)"/>
+  <path d="M0 320 L170 190 L310 280 L470 165 L650 285 L800 210 L800 450 L0 450 Z" fill="#182b3a"/>
+  <path d="M170 190 L215 225 L145 225 Z" fill="#dceefb"/>
+  <path d="M470 165 L520 205 L435 205 Z" fill="#dceefb"/>
+  <rect x="0" y="340" width="800" height="110" fill="#1e4d6b"/>
+  <ellipse cx="420" cy="395" rx="220" ry="22" fill="#80ed99" opacity="0.35"/>
+</svg>

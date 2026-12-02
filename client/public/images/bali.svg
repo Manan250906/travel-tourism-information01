@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+  <defs>
+    <linearGradient id="bSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffb703"/>
+      <stop offset="55%" stop-color="#fb8500"/>
+      <stop offset="100%" stop-color="#219ebc"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#bSky)"/>
+  <circle cx="400" cy="180" r="64" fill="#fff3b0" opacity="0.88"/>
+  <path d="M0 300 Q200 240 420 295 T800 270 L800 450 L0 450 Z" fill="#2d6a4f"/>
+  <path d="M0 355 Q240 305 500 355 T800 335 L800 450 L0 450 Z" fill="#1b4332"/>
+  <g transform="translate(560,180)" fill="#081c15">
+    <rect x="28" y="45" width="38" height="105"/>
+    <path d="M10 60 L47 32 L84 60 Z"/>
+    <path d="M18 90 L47 68 L76 90 Z"/>
+    <path d="M14 120 L47 98 L80 120 Z"/>
+  </g>
+</svg>

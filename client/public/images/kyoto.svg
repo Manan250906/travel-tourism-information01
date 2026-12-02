@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f7d7c4"/>
+      <stop offset="55%" stop-color="#f3a683"/>
+      <stop offset="100%" stop-color="#d66853"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#sky)"/>
+  <circle cx="620" cy="120" r="56" fill="#fff3e6" opacity="0.9"/>
+  <path d="M0 320 Q200 240 420 300 T800 270 L800 450 L0 450 Z" fill="#2d4059" opacity="0.75"/>
+  <path d="M0 360 Q260 290 540 345 T800 325 L800 450 L0 450 Z" fill="#1b263b"/>
+  <!-- Pagoda silhouette -->
+  <g fill="#121824" transform="translate(260,150)">
+    <rect x="64" y="40" width="52" height="175"/>
+    <path d="M25 65 L90 35 L155 65 Z"/>
+    <path d="M35 105 L90 80 L145 105 Z"/>
+    <path d="M20 145 L90 118 L160 145 Z"/>
+    <rect x="86" y="8" width="8" height="32"/>
+  </g>
+  <!-- Torii -->
+  <g fill="#c83e37" transform="translate(520,255)">
+    <rect x="0" y="18" width="120" height="12" rx="4"/>
+    <rect x="12" y="38" width="96" height="8"/>
+    <rect x="20" y="25" width="14" height="90"/>
+    <rect x="86" y="25" width="14" height="90"/>
+  </g>
+</svg>

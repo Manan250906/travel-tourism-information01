@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+  <defs>
+    <linearGradient id="jSky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fde2b8"/>
+      <stop offset="60%" stop-color="#f29e74"/>
+      <stop offset="100%" stop-color="#c95b49"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#jSky)"/>
+  <circle cx="170" cy="115" r="52" fill="#fff5d6" opacity="0.9"/>
+  <path d="M0 315 L140 245 L290 295 L490 220 L670 285 L800 240 L800 450 L0 450 Z" fill="#9c423c" opacity="0.65"/>
+  <!-- Palace / Hawa Mahal inspired facade -->
+  <g transform="translate(215,155)" fill="#d86c5c" stroke="#7d2b25" stroke-width="2">
+    <rect x="30" y="75" width="310" height="165"/>
+    <path d="M60 75 Q95 20 130 75 Z" fill="#e58677"/>
+    <path d="M150 75 Q185 10 220 75 Z" fill="#e58677"/>
+    <path d="M240 75 Q275 20 310 75 Z" fill="#e58677"/>
+    <g fill="#f9d8c9" stroke="none">
+      <rect x="60" y="105" width="24" height="36" rx="12"/>
+      <rect x="112" y="105" width="24" height="36" rx="12"/>
+      <rect x="172" y="95" width="28" height="44" rx="14"/>
+      <rect x="234" y="105" width="24" height="36" rx="12"/>
+      <rect x="286" y="105" width="24" height="36" rx="12"/>
+      <rect x="60" y="162" width="24" height="36" rx="12"/>
+      <rect x="112" y="162" width="24" height="36" rx="12"/>
+      <rect x="172" y="162" width="28" height="36" rx="14"/>
+      <rect x="234" y="162" width="24" height="36" rx="12"/>
+      <rect x="286" y="162" width="24" height="36" rx="12"/>
+    </g>
+  </g>
+  <rect x="0" y="385" width="800" height="65" fill="#5b2220"/>
+</svg>
